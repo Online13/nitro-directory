@@ -454,4 +454,34 @@
     android: true,
     macos: true,
   },
+  {
+    githubUrl: 'https://github.com/citricacid-pl/nitro-ui-date-picker/tree/main/package',
+    npmPkg: 'nitro-ui-date-picker',
+    ios: true,
+    android: true,
+  },
+  {
+    githubUrl: 'https://github.com/anultravioletaurora/nitro-ui-vector-icons/tree/main/packages/common',
+    npmPkg: '@nitro-ui-vector-icons/common',
+    ios: true,
+    android: true,
+  },
+  {
+    githubUrl: 'https://github.com/anultravioletaurora/nitro-ui-vector-icons/tree/main/packages/iconoir',
+    npmPkg: '@nitro-ui-vector-icons/iconoir',
+    ios: true,
+    android: true,
+  },
+  {
+    githubUrl: 'https://github.com/anultravioletaurora/nitro-ui-vector-icons/tree/main/packages/material-design-icons',
+    npmPkg: '@nitro-ui-vector-icons/material-design-icons',
+    ios: true,
+    android: true,
+  },
+  {
+    githubUrl: 'https://github.com/JaydeepAgravat/nitro-ui-card-swipe/tree/main/package',
+    npmPkg: 'nitro-ui-card-swipe',
+    ios: true,
+    android: true,
+  },
 ]
