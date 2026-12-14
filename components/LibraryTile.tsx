@@ -27,8 +27,7 @@ type Props = {
 };
 
 export default function LibraryTile({ library }: Props) {
-  const name = library.npmPkg ?? library.githubUrl.split('/').filter(Boolean).at(-1);
-  const license = typeof library.license === 'string' ? library.license : library.license?.type;
+  const name = library.npmPkg ?? library.githubUrl.split('/').filter(Boolean).at(-1);;
   const repositoryUrl = typeof library.repository === 'string' ? library.repository : library.repository?.url;
   const websiteUrl =
     library.homepage && !isRepositoryOrReadmeUrl(library.homepage, [library.githubUrl, repositoryUrl])
@@ -60,9 +59,8 @@ export default function LibraryTile({ library }: Props) {
     },
     {
       label: 'License',
-      value: license ?? 'Unknown',
+      value: library.license.join(', ') || 'Unknown',
       Icon: BookOpenTextIcon,
-      href: license ? `https://choosealicense.com/licenses/${license.toLowerCase()}` : undefined,
       small: true,
     },
   ].filter(Boolean) as LibraryMetric[];
@@ -144,7 +142,18 @@ export default function LibraryTile({ library }: Props) {
                 {metric.label}
               </dt>
               <dd className={tw('text-ink text-sm font-medium tabular-nums', metric.small && 'text-xs')}>
-                {metric.href ? (
+                {metric.label === 'License' && library.license.length > 0 ? (
+                  <span className="inline-flex flex-wrap justify-end gap-x-1.5">
+                    {library.license.map(license => (
+                      <ExternalLink
+                        key={license}
+                        href={`https://spdx.org/licenses/${encodeURIComponent(license)}.html`}
+                        ariaLabel={`View ${license} license details`}>
+                        {license}
+                      </ExternalLink>
+                    ))}
+                  </span>
+                ) : metric.href ? (
                   <ExternalLink
                     href={metric.href}
                     ariaLabel={`View ${name} on npm`}

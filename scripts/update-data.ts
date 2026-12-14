@@ -6,7 +6,7 @@ import {
   type GitHubTree,
   type PackageMetadata,
 } from '~/lib/types';
-import { getChangelogPathPriorities } from '~/lib/utils';
+import { getChangelogPathPriorities, normalizeLicense } from '~/lib/utils';
 
 const inputPath = `${import.meta.dir}/../nitroui-libraries.json5`;
 const outputPath = `${import.meta.dir}/../public/data.json`;
@@ -354,7 +354,7 @@ async function enrichEntry(entry: DirectoryEntry): Promise<EnrichedEntry> {
       version: packageMetadata.version,
       changelogUrl,
       description: packageMetadata.description ?? repository.description,
-      license: packageMetadata.license,
+      license: normalizeLicense(packageMetadata.license),
       homepage: packageMetadata.homepage,
       repository: packageMetadata.repository ?? repository.html_url,
       stars: repository.stargazers_count,

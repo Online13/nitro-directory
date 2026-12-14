@@ -1,6 +1,6 @@
 import { twMerge } from 'tailwind-merge';
 
-import { type EnrichedEntry, type LibrarySort } from '~/lib/types';
+import { type EnrichedEntry, type LibrarySort, type License, type PackageLicense } from '~/lib/types';
 
 export const countFormatter = new Intl.NumberFormat('en-US');
 export const dateFormatter = new Intl.DateTimeFormat('en-US', {
@@ -28,6 +28,30 @@ export function formatBytes(bytes: number): string {
 
 export function tw(...classes: (string | false | null | undefined)[]) {
   return twMerge(classes.filter(Boolean).join(' '));
+}
+
+export function getLicenses(license?: License | PackageLicense): string[] {
+  const value = typeof license === 'string' ? license : Array.isArray(license) ? license : license?.type;
+  const sources = Array.isArray(value) ? value : value ? [value] : [];
+  const licenseIds = new Set<string>();
+
+  for (const source of sources) {
+    for (const expressionPart of source.split(/\s+(?:AND|OR)\s+/)) {
+      const licenseId = expressionPart
+        .replace(/[()]/g, '')
+        .split(/\s+WITH\s+/)[0]
+        .trim();
+      if (licenseId) {
+        licenseIds.add(licenseId);
+      }
+    }
+  }
+
+  return [...licenseIds];
+}
+
+export function normalizeLicense(license?: PackageLicense): License {
+  return getLicenses(license);
 }
 
 export function compareLibraries(a: EnrichedEntry, b: EnrichedEntry, sort: LibrarySort): number {

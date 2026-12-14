@@ -9,10 +9,13 @@ export type DirectoryEntry = {
   dev?: boolean;
 };
 
+export type License = string[];
+export type PackageLicense = string | { type?: string };
+
 export type EnrichedEntry = DirectoryEntry & {
   version?: string;
   description?: string | null;
-  license?: string | { type?: string };
+  license: License;
   homepage?: string;
   repository?: string | { type?: string; url?: string; directory?: string };
   stars: number;
@@ -58,7 +61,7 @@ export type PackageMetadata = {
   version?: string;
   description?: string;
   private?: boolean;
-  license?: string | { type?: string };
+  license?: PackageLicense;
   homepage?: string;
   repository?: string | { type?: string; url?: string; directory?: string };
 };
