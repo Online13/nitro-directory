@@ -196,7 +196,7 @@
   },
   {
     githubUrl: 'https://github.com/gugell/nitro-ui-maps/tree/main/packages/maplibre',
-    npmPkg: '@gugell/nitro-ui-maps',
+    npmPkg: '@gugell/nitro-ui-maps-maplibre',
     ios: true,
     android: true,
   },

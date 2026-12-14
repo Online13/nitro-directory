@@ -348,6 +348,12 @@ async function enrichEntry(entry: DirectoryEntry): Promise<EnrichedEntry> {
 
     const npmPkg = typeof entry.npmPkg === 'string' ? entry.npmPkg : packageMetadata.name;
 
+    if (packageMetadata.name !== npmPkg) {
+      throw new Error(
+        `${owner}/${repo}${packagePath ? `/${packagePath}` : ''}/package.json name "${packageMetadata.name}" does not match configured npmPkg "${entry.npmPkg}"`
+      );
+    }
+
     return {
       ...entry,
       npmPkg,

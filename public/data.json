@@ -7,7 +7,9 @@
     "npmPkg": "nitro-mmkv",
     "version": "0.6.1",
     "description": "Build native iOS and Android apps with React and TypeScript.",
-    "license": ["MIT"],
+    "license": [
+      "MIT"
+    ],
     "repository": {
       "type": "git",
       "url": "git+https://github.com/margelo/nitro-ui.git",
@@ -15,11 +17,11 @@
     },
     "stars": 1832,
     "forks": 76,
-    "openIssues": 567,
+    "openIssues": 566,
     "watchers": 4,
     "createdAt": "2026-09-16T18:33:39Z",
     "updatedAt": "2026-12-14T00:41:24Z",
-    "pushedAt": "2026-12-14T00:32:27Z",
+    "pushedAt": "2026-12-14T10:08:29Z",
     "archived": false,
     "npmDownloads": {
       "lastWeek": 7653,
@@ -35,7 +37,9 @@
     "npmPkg": "nitro-networking",
     "version": "0.6.1",
     "description": "Build native iOS and Android apps with React and TypeScript.",
-    "license": ["MIT"],
+    "license": [
+      "MIT"
+    ],
     "repository": {
       "type": "git",
       "url": "git+https://github.com/margelo/nitro-ui.git",
@@ -43,11 +47,11 @@
     },
     "stars": 1832,
     "forks": 76,
-    "openIssues": 567,
+    "openIssues": 566,
     "watchers": 4,
     "createdAt": "2026-09-16T18:33:39Z",
     "updatedAt": "2026-12-14T00:41:24Z",
-    "pushedAt": "2026-12-14T00:32:27Z",
+    "pushedAt": "2026-12-14T10:08:29Z",
     "archived": false,
     "npmDownloads": {
       "lastWeek": 73323,
@@ -62,7 +66,9 @@
     "npmPkg": "nitro-ffigen",
     "version": "0.6.1",
     "description": "Build native iOS and Android apps with React and TypeScript.",
-    "license": ["MIT"],
+    "license": [
+      "MIT"
+    ],
     "repository": {
       "type": "git",
       "url": "git+https://github.com/margelo/nitro-ui.git",
@@ -70,11 +76,11 @@
     },
     "stars": 1832,
     "forks": 76,
-    "openIssues": 567,
+    "openIssues": 566,
     "watchers": 4,
     "createdAt": "2026-09-16T18:33:39Z",
     "updatedAt": "2026-12-14T00:41:24Z",
-    "pushedAt": "2026-12-14T00:32:27Z",
+    "pushedAt": "2026-12-14T10:08:29Z",
     "archived": false,
     "npmDownloads": {
       "lastWeek": 640,
@@ -89,7 +95,9 @@
     "npmPkg": "nitro-ui-glass",
     "version": "0.6.1",
     "description": "Build native iOS and Android apps with React and TypeScript.",
-    "license": ["MIT"],
+    "license": [
+      "MIT"
+    ],
     "repository": {
       "type": "git",
       "url": "git+https://github.com/margelo/nitro-ui.git",
@@ -97,11 +105,11 @@
     },
     "stars": 1832,
     "forks": 76,
-    "openIssues": 567,
+    "openIssues": 566,
     "watchers": 4,
     "createdAt": "2026-09-16T18:33:39Z",
     "updatedAt": "2026-12-14T00:41:24Z",
-    "pushedAt": "2026-12-14T00:32:27Z",
+    "pushedAt": "2026-12-14T10:08:29Z",
     "archived": false,
     "npmDownloads": {
       "lastWeek": 63108,
@@ -117,7 +125,9 @@
     "version": "11.0.0-alpha.2",
     "changelogUrl": "https://github.com/margelo/nitro-sqlite/blob/main/CHANGELOG.md",
     "description": "SQLite for NitroUI, built with Nitro Modules",
-    "license": ["MIT"],
+    "license": [
+      "MIT"
+    ],
     "homepage": "https://sqlite.margelo.com",
     "repository": {
       "type": "git",
@@ -146,7 +156,9 @@
     "version": "0.1.1",
     "changelogUrl": "https://github.com/hobo-devs/nitro-ui-lottie/blob/main/CHANGELOG.md",
     "description": "Lottie animations for NitroUI, backed by lottie-ios and lottie-android.",
-    "license": ["Apache-2.0"],
+    "license": [
+      "Apache-2.0"
+    ],
     "homepage": "https://github.com/hobo-devs/nitro-ui-lottie#readme",
     "repository": {
       "type": "git",
@@ -174,7 +186,9 @@
     "version": "0.3.2",
     "changelogUrl": "https://github.com/JaydeepAgravat/nitro-ui-localize/blob/main/CHANGELOG.md",
     "description": "The user's languages, region, currencies, time zone, 12/24h, units and first weekday for NitroUI apps, with a change listener.",
-    "license": ["MIT"],
+    "license": [
+      "MIT"
+    ],
     "homepage": "https://jaydeepagravat.github.io/nitro-ui-localize/",
     "repository": {
       "type": "git",
@@ -203,7 +217,9 @@
     "npmPkg": "nitro-screen-choreography",
     "version": "0.0.1-alpha.0",
     "description": "Choreographed multi-element shared transitions for NitroUI",
-    "license": ["MIT"],
+    "license": [
+      "MIT"
+    ],
     "homepage": "https://github.com/DorianMazur/nitro-screen-choreography#readme",
     "repository": {
       "type": "git",
@@ -231,7 +247,9 @@
     "version": "0.1.2",
     "changelogUrl": "https://github.com/DewXIT/nitro-ui-haptics/blob/main/CHANGELOG.md",
     "description": "Haptic feedback for NitroUI apps on iOS and Android: impact, notification and selection.",
-    "license": ["MIT"],
+    "license": [
+      "MIT"
+    ],
     "homepage": "https://github.com/DewXIT/nitro-ui-haptics#readme",
     "repository": {
       "type": "git",
@@ -259,7 +277,9 @@
     "npmPkg": "nitro-ui-splash-screen",
     "version": "0.1.1",
     "description": "A splash screen for NitroUI apps: a cover from the first line of JavaScript until the app is ready.",
-    "license": ["MIT"],
+    "license": [
+      "MIT"
+    ],
     "homepage": "https://github.com/animate-react-native/nitro-ui-splash-screen#readme",
     "repository": "https://github.com/animate-react-native/nitro-ui-splash-screen",
     "stars": 4,
@@ -284,7 +304,9 @@
     "version": "0.2.1",
     "changelogUrl": "https://github.com/trentiums/nitro-ui-permissions/blob/main/CHANGELOG.md",
     "description": "Universal native permissions management for NitroUI. Lightweight, type-safe, and powered by Nitro. Inspired by react-native-permissions.",
-    "license": ["MIT"],
+    "license": [
+      "MIT"
+    ],
     "homepage": "https://trentiums.github.io/nitro-ui-permissions/",
     "repository": {
       "type": "git",
@@ -312,7 +334,9 @@
     "version": "0.1.2",
     "changelogUrl": "https://github.com/DewXIT/nitro-ui-share/blob/main/CHANGELOG.md",
     "description": "Open the native share sheet in NitroUI apps on iOS and Android.",
-    "license": ["MIT"],
+    "license": [
+      "MIT"
+    ],
     "homepage": "https://github.com/DewXIT/nitro-ui-share#readme",
     "repository": {
       "type": "git",
@@ -341,7 +365,9 @@
     "version": "0.4.0",
     "changelogUrl": "https://github.com/margelo/react-native-tgfx/blob/main/packages/react-native-tgfx-vision-camera/CHANGELOG.md",
     "description": "A declarative, Skia-style GPU 2D canvas for NitroUI, backed by Tencent's tgfx.",
-    "license": ["MIT"],
+    "license": [
+      "MIT"
+    ],
     "homepage": "https://github.com/margelo/react-native-tgfx#readme",
     "repository": {
       "type": "git",
@@ -370,7 +396,9 @@
     "npmPkg": "nitro-motion",
     "version": "0.1.0",
     "description": "Declarative, physics-driven animations and MotionValues for NitroUI",
-    "license": ["MIT"],
+    "license": [
+      "MIT"
+    ],
     "homepage": "https://github.com/DorianMazur/nitro-motion#readme",
     "repository": {
       "type": "git",
@@ -397,7 +425,9 @@
     "npmPkg": "nitro-keychain",
     "version": "0.1.0",
     "description": "Secure credential storage (iOS Keychain and Android Keystore) for NitroUI.",
-    "license": ["MIT"],
+    "license": [
+      "MIT"
+    ],
     "homepage": "https://github.com/DorianMazur/nitro-keychain#readme",
     "repository": {
       "type": "git",
@@ -425,7 +455,9 @@
     "version": "0.1.2",
     "changelogUrl": "https://github.com/DewXIT/nitro-ui-clipboard/blob/main/CHANGELOG.md",
     "description": "Read, write and clear the system clipboard in NitroUI apps on iOS and Android.",
-    "license": ["MIT"],
+    "license": [
+      "MIT"
+    ],
     "homepage": "https://github.com/DewXIT/nitro-ui-clipboard#readme",
     "repository": {
       "type": "git",
@@ -454,7 +486,9 @@
     "dev": true,
     "version": "0.2.0",
     "description": "Testing Library for NitroUI apps, built on test-renderer.",
-    "license": ["MIT"],
+    "license": [
+      "MIT"
+    ],
     "homepage": "https://github.com/callstack/nitro-ui-testing-library/tree/main/packages/testing-library#readme",
     "repository": {
       "type": "git",
@@ -484,7 +518,9 @@
     "version": "0.1.1",
     "changelogUrl": "https://github.com/Aris-ngoy/nitroui-libraries/blob/main/packages/nitrowind/CHANGELOG.md",
     "description": "Tailwind CSS classes for NitroUI: className compiles to NitroUI layout, style and text props.",
-    "license": ["MIT"],
+    "license": [
+      "MIT"
+    ],
     "homepage": "https://github.com/Aris-ngoy/nitroui-libraries/tree/main/packages/nitrowind#readme",
     "repository": {
       "type": "git",
@@ -513,7 +549,9 @@
     "version": "0.1.1",
     "changelogUrl": "https://github.com/Aris-ngoy/nitroui-libraries/blob/main/packages/nitrowind-native/CHANGELOG.md",
     "description": "Optional native capabilities for NitroWind: reduced-motion variants and animated theme transitions.",
-    "license": ["MIT"],
+    "license": [
+      "MIT"
+    ],
     "homepage": "https://github.com/Aris-ngoy/nitroui-libraries/tree/main/packages/nitrowind-native#readme",
     "repository": {
       "type": "git",
@@ -542,7 +580,9 @@
     "version": "0.1.1",
     "changelogUrl": "https://github.com/nhonn/nitro-google-signin/blob/master/packages/nitro-google-signin/CHANGELOG.md",
     "description": "Google Sign-In for NitroUI apps: Credential Manager on Android and the Google Sign-In SDK on iOS, built with Nitro 1.0.",
-    "license": ["MIT"],
+    "license": [
+      "MIT"
+    ],
     "homepage": "https://github.com/nhonn/nitro-google-signin#readme",
     "repository": {
       "type": "git",
@@ -570,7 +610,9 @@
     "version": "0.1.1",
     "changelogUrl": "https://github.com/nhonn/nitro-apple-signin/blob/master/packages/nitro-apple-signin/CHANGELOG.md",
     "description": "Sign in with Apple for NitroUI apps: AuthenticationServices on iOS, built with Nitro 1.0.",
-    "license": ["MIT"],
+    "license": [
+      "MIT"
+    ],
     "homepage": "https://github.com/nhonn/nitro-apple-signin#readme",
     "repository": {
       "type": "git",
@@ -599,7 +641,9 @@
     "version": "0.1.0",
     "changelogUrl": "https://github.com/nhonn/nitro-view-shot/blob/master/packages/nitro-view-shot/CHANGELOG.md",
     "description": "Capture NitroUI views as native images on iOS and Android, built with Nitro 1.0.",
-    "license": ["MIT"],
+    "license": [
+      "MIT"
+    ],
     "homepage": "https://github.com/nhonn/nitro-view-shot#readme",
     "repository": {
       "type": "git",
@@ -628,7 +672,9 @@
     "version": "0.6.0",
     "changelogUrl": "https://github.com/dannyhw/storybook-nitroui/blob/main/packages/storybook-nitroui-containers/CHANGELOG.md",
     "description": "Native container views for storybook-nitroui: a non-modal bottom sheet and a preview container that overrides the environment for its subtree.",
-    "license": ["MIT"],
+    "license": [
+      "MIT"
+    ],
     "homepage": "https://github.com/dannyhw/storybook-nitroui#readme",
     "repository": {
       "type": "git",
@@ -657,7 +703,9 @@
     "version": "0.6.0",
     "changelogUrl": "https://github.com/dannyhw/storybook-nitroui/blob/main/packages/storybook-nitroui-controls/CHANGELOG.md",
     "description": "Native control views (switch, slider, stepper, segmented, menus, radio, checkbox, date, color, file) for NitroUI apps.",
-    "license": ["MIT"],
+    "license": [
+      "MIT"
+    ],
     "homepage": "https://github.com/dannyhw/storybook-nitroui#readme",
     "repository": {
       "type": "git",
@@ -686,7 +734,9 @@
     "version": "0.6.0",
     "changelogUrl": "https://github.com/dannyhw/storybook-nitroui/blob/main/packages/storybook-nitroui/CHANGELOG.md",
     "description": "Storybook framework for NitroUI apps: on-device preview and manager, Node-side indexing and docgen.",
-    "license": ["MIT"],
+    "license": [
+      "MIT"
+    ],
     "homepage": "https://github.com/dannyhw/storybook-nitroui#readme",
     "repository": {
       "type": "git",
@@ -715,7 +765,9 @@
     "version": "0.1.1",
     "changelogUrl": "https://github.com/JoaoPauloCMarra/nitro-markdown/blob/main/CHANGELOG.md",
     "description": "Native Markdown parser and renderer for NitroUI on iOS and Android: CommonMark, GFM, math, streaming and a headless AST.",
-    "license": ["MIT"],
+    "license": [
+      "MIT"
+    ],
     "homepage": "https://github.com/JoaoPauloCMarra/nitro-markdown#readme",
     "repository": {
       "type": "git",
@@ -743,7 +795,9 @@
     "version": "0.5.0",
     "changelogUrl": "https://github.com/voidhashcom/voidhash/blob/main/libraries/nitro-ui/CHANGELOG.md",
     "description": "Voidhash NitroUI SDK for in-app purchases.",
-    "license": ["MIT"],
+    "license": [
+      "MIT"
+    ],
     "homepage": "https://voidhash.com/docs",
     "repository": {
       "type": "git",
@@ -756,7 +810,7 @@
     "watchers": 0,
     "createdAt": "2026-11-16T09:39:47Z",
     "updatedAt": "2026-12-09T13:38:41Z",
-    "pushedAt": "2026-12-12T19:40:36Z",
+    "pushedAt": "2026-12-14T09:24:53Z",
     "archived": false,
     "npmDownloads": {
       "lastWeek": 62,
@@ -770,7 +824,9 @@
     "npmPkg": "nitro-ui-desktop",
     "version": "0.0.8",
     "description": "Desktop APIs and native AppKit controls for NitroUI on macOS.",
-    "license": ["MIT"],
+    "license": [
+      "MIT"
+    ],
     "homepage": "https://github.com/imranbarbhuiya/nitro-ui-desktop/tree/main/packages/nitro-ui-desktop#readme",
     "repository": {
       "type": "git",
@@ -783,7 +839,7 @@
     "watchers": 0,
     "createdAt": "2026-12-04T02:43:47Z",
     "updatedAt": "2026-12-11T13:37:21Z",
-    "pushedAt": "2026-12-14T08:05:16Z",
+    "pushedAt": "2026-12-14T10:07:13Z",
     "archived": false,
     "npmDownloads": {
       "lastWeek": 1033,
@@ -797,7 +853,9 @@
     "npmPkg": "nitro-ui-macos",
     "version": "0.0.8",
     "description": "macOS (AppKit) target, bundler platform plugin, and CLI for NitroUI.",
-    "license": ["MIT"],
+    "license": [
+      "MIT"
+    ],
     "homepage": "https://github.com/imranbarbhuiya/nitro-ui-desktop/tree/main/packages/nitro-ui-macos#readme",
     "repository": {
       "type": "git",
@@ -810,7 +868,7 @@
     "watchers": 0,
     "createdAt": "2026-12-04T02:43:47Z",
     "updatedAt": "2026-12-11T13:37:21Z",
-    "pushedAt": "2026-12-14T08:05:16Z",
+    "pushedAt": "2026-12-14T10:07:13Z",
     "archived": false,
     "npmDownloads": {
       "lastWeek": 1066,
@@ -826,7 +884,9 @@
     "version": "0.1.0",
     "changelogUrl": "https://github.com/nhonn/nitro-ui-admob/blob/master/packages/nitro-ui-admob/CHANGELOG.md",
     "description": "Google Mobile Ads (AdMob) for NitroUI apps: banner, interstitial, rewarded, rewarded interstitial and app open ads.",
-    "license": ["MIT"],
+    "license": [
+      "MIT"
+    ],
     "homepage": "https://github.com/nhonn/nitro-ui-admob#readme",
     "repository": {
       "type": "git",
@@ -855,7 +915,9 @@
     "version": "0.1.0",
     "changelogUrl": "https://github.com/jonstuebe/nitro-ui-tracking-transparency/blob/main/CHANGELOG.md",
     "description": "App Tracking Transparency for NitroUI apps on iOS and Android: the tracking prompt, its status and the advertising ID.",
-    "license": ["MIT"],
+    "license": [
+      "MIT"
+    ],
     "homepage": "https://github.com/jonstuebe/nitro-ui-tracking-transparency#readme",
     "repository": {
       "type": "git",
@@ -884,7 +946,9 @@
     "version": "0.1.0",
     "changelogUrl": "https://github.com/jonstuebe/nitro-ui-video/blob/main/CHANGELOG.md",
     "description": "Video playback for NitroUI apps on iOS and Android: a VideoView for MP4 and HLS, on AVPlayer and Media3 ExoPlayer.",
-    "license": ["MIT"],
+    "license": [
+      "MIT"
+    ],
     "homepage": "https://github.com/jonstuebe/nitro-ui-video#readme",
     "repository": {
       "type": "git",
@@ -913,7 +977,9 @@
     "version": "0.1.0",
     "changelogUrl": "https://github.com/jonstuebe/nitro-ui-media-library/blob/main/CHANGELOG.md",
     "description": "The photo library for NitroUI apps on iOS and Android: save, list and read photos and videos, thumbnails, and albums.",
-    "license": ["MIT"],
+    "license": [
+      "MIT"
+    ],
     "homepage": "https://github.com/jonstuebe/nitro-ui-media-library#readme",
     "repository": {
       "type": "git",
@@ -942,7 +1008,9 @@
     "version": "0.1.0",
     "changelogUrl": "https://github.com/jonstuebe/nitro-ui-screen-orientation/blob/main/CHANGELOG.md",
     "description": "Screen orientation for NitroUI apps on iOS and Android: read, lock and watch the interface orientation.",
-    "license": ["MIT"],
+    "license": [
+      "MIT"
+    ],
     "homepage": "https://github.com/jonstuebe/nitro-ui-screen-orientation#readme",
     "repository": {
       "type": "git",
@@ -970,7 +1038,9 @@
     "npmPkg": "nitro-ui-pdf-editor",
     "version": "0.9.1",
     "description": "NitroUI PDF editor, powered by PoDoFo with PAdES signing support.",
-    "license": ["MIT"],
+    "license": [
+      "MIT"
+    ],
     "homepage": "https://github.com/Doko-Demo-Doa/nitro-pdf-editor#readme",
     "repository": {
       "type": "git",
@@ -999,7 +1069,9 @@
     "version": "0.6.0",
     "changelogUrl": "https://github.com/gugell/nitro-ui-maps/blob/main/packages/core/CHANGELOG.md",
     "description": "One map API for NitroUI apps on iOS and Android, drawn by the engine you install (MapLibre Native first): camera, markers with icons and clustering, gestures, the user's location.",
-    "license": ["MIT"],
+    "license": [
+      "MIT"
+    ],
     "homepage": "https://github.com/gugell/nitro-ui-maps#readme",
     "repository": {
       "type": "git",
@@ -1022,13 +1094,15 @@
   },
   {
     "githubUrl": "https://github.com/gugell/nitro-ui-maps/tree/main/packages/maplibre",
-    "npmPkg": "@gugell/nitro-ui-maps",
+    "npmPkg": "@gugell/nitro-ui-maps-maplibre",
     "ios": true,
     "android": true,
     "version": "0.6.0",
     "changelogUrl": "https://github.com/gugell/nitro-ui-maps/blob/main/packages/maplibre/CHANGELOG.md",
     "description": "The MapLibre Native engine for @gugell/nitro-ui-maps: native pan, pinch, rotate and double-tap, GeoJSON markers with clustering, any MapLibre style, the user's location.",
-    "license": ["MIT"],
+    "license": [
+      "MIT"
+    ],
     "homepage": "https://github.com/gugell/nitro-ui-maps#readme",
     "repository": {
       "type": "git",
@@ -1044,10 +1118,10 @@
     "pushedAt": "2026-12-07T21:34:32Z",
     "archived": false,
     "npmDownloads": {
-      "lastWeek": 713,
-      "lastMonth": 1128
+      "lastWeek": 660,
+      "lastMonth": 1133
     },
-    "npmPackageSizeBytes": 80178
+    "npmPackageSizeBytes": 331376
   },
   {
     "githubUrl": "https://github.com/qusaieilouti99/nitro-ui-webrtc/tree/main/packages/nitro-ui-webrtc",
@@ -1057,7 +1131,9 @@
     "version": "0.2.0",
     "changelogUrl": "https://github.com/qusaieilouti99/nitro-ui-webrtc/blob/main/packages/nitro-ui-webrtc/CHANGELOG.md",
     "description": "High-performance Chromium WebRTC core for NitroUI powered by Nitro v1",
-    "license": ["MIT"],
+    "license": [
+      "MIT"
+    ],
     "homepage": "https://github.com/qusaieilouti99/nitro-ui-webrtc/tree/main/packages/nitro-ui-webrtc#readme",
     "repository": {
       "type": "git",
@@ -1086,7 +1162,9 @@
     "version": "0.2.0",
     "changelogUrl": "https://github.com/qusaieilouti99/nitro-ui-webrtc/blob/main/packages/nitro-ui-webrtc-view/CHANGELOG.md",
     "description": "Hardware-accelerated native NitroUI video renderer (<RTCVideoView />) for nitro-ui-webrtc",
-    "license": ["MIT"],
+    "license": [
+      "MIT"
+    ],
     "homepage": "https://github.com/qusaieilouti99/nitro-ui-webrtc/tree/main/packages/nitro-ui-webrtc-view#readme",
     "repository": {
       "type": "git",
@@ -1115,7 +1193,9 @@
     "version": "0.1.1",
     "changelogUrl": "https://github.com/qusaieilouti99/nitro-ui-webrtc/blob/main/packages/nitro-ui-webrtc-web-compat/CHANGELOG.md",
     "description": "W3C WebRTC compatibility shim (RTCPeerConnection, RTCDataChannel, MediaStream, mediaDevices, globals) for nitro-ui-webrtc",
-    "license": ["MIT"],
+    "license": [
+      "MIT"
+    ],
     "homepage": "https://github.com/qusaieilouti99/nitro-ui-webrtc/tree/main/packages/nitro-ui-webrtc-web-compat#readme",
     "repository": {
       "type": "git",
@@ -1144,7 +1224,9 @@
     "version": "0.1.1",
     "changelogUrl": "https://github.com/qusaieilouti99/nitro-ui-webrtc/blob/main/packages/nitro-ui-webrtc-e2ee/CHANGELOG.md",
     "description": "Experimental RFC 9605 SFrame 1.0 End-to-End Encryption plugin for nitro-ui-webrtc",
-    "license": ["MIT"],
+    "license": [
+      "MIT"
+    ],
     "homepage": "https://github.com/qusaieilouti99/nitro-ui-webrtc/tree/main/packages/nitro-ui-webrtc-e2ee#readme",
     "repository": {
       "type": "git",
@@ -1173,7 +1255,9 @@
     "version": "0.2.0",
     "changelogUrl": "https://github.com/qusaieilouti99/nitro-ui-webrtc/blob/main/packages/nitro-ui-webrtc-screen/CHANGELOG.md",
     "description": "Native screen sharing (iOS ReplayKit + Android 14+ MediaProjection) for nitro-ui-webrtc",
-    "license": ["MIT"],
+    "license": [
+      "MIT"
+    ],
     "homepage": "https://github.com/qusaieilouti99/nitro-ui-webrtc/tree/main/packages/nitro-ui-webrtc-screen#readme",
     "repository": {
       "type": "git",
@@ -1202,7 +1286,9 @@
     "version": "0.2.0",
     "changelogUrl": "https://github.com/qusaieilouti99/nitro-ui-webrtc/blob/main/packages/nitro-ui-webrtc-processors/CHANGELOG.md",
     "description": "Pre-encode background blur, virtual backgrounds, low-light, touch-up, and GPU camera filters for nitro-ui-webrtc",
-    "license": ["MIT"],
+    "license": [
+      "MIT"
+    ],
     "homepage": "https://github.com/qusaieilouti99/nitro-ui-webrtc/tree/main/packages/nitro-ui-webrtc-processors#readme",
     "repository": {
       "type": "git",
@@ -1231,7 +1317,9 @@
     "npmPkg": "better-auth-nitro-ui",
     "version": "0.2.1",
     "description": "Better Auth integration for NitroUI applications on iOS, Android, and macOS (server and client plugins).",
-    "license": ["MIT"],
+    "license": [
+      "MIT"
+    ],
     "homepage": "https://github.com/rohanskalkat/better-auth-nitro-ui#readme",
     "repository": {
       "type": "git",
@@ -1259,7 +1347,9 @@
     "npmPkg": "nitro-web-browser",
     "version": "0.2.0",
     "description": "System browser and web authentication sessions for NitroUI.",
-    "license": ["MIT"],
+    "license": [
+      "MIT"
+    ],
     "repository": "https://github.com/rohanskalkat/nitro-packages",
     "stars": 1,
     "forks": 0,
@@ -1283,7 +1373,9 @@
     "version": "0.3.1",
     "changelogUrl": "https://github.com/gugell/app-kit/blob/main/packages/core/CHANGELOG.md",
     "description": "A predefined sheet of actions for whatever the person picked (a place, a link, a file) in NitroUI apps: packs supply the actions, the sheet is NitroUI's own sheet with detents or the system action sheet.",
-    "license": ["MIT"],
+    "license": [
+      "MIT"
+    ],
     "homepage": "https://github.com/gugell/app-kit#readme",
     "repository": {
       "type": "git",
@@ -1312,7 +1404,9 @@
     "version": "0.3.1",
     "changelogUrl": "https://github.com/gugell/app-kit/blob/main/packages/share/CHANGELOG.md",
     "description": "Share destinations for @gugell/nitro-ui-action-sheet: WhatsApp, Telegram, Viber, Messenger, X, Messages, Mail, copy link and the system share sheet, in the order you choose, showing only the apps installed.",
-    "license": ["MIT"],
+    "license": [
+      "MIT"
+    ],
     "homepage": "https://github.com/gugell/app-kit#readme",
     "repository": {
       "type": "git",
@@ -1341,7 +1435,9 @@
     "version": "0.3.1",
     "changelogUrl": "https://github.com/gugell/app-kit/blob/main/packages/navigation/CHANGELOG.md",
     "description": "Directions and place actions for @gugell/nitro-ui-action-sheet: every installed maps, transit and ride app, copy the address or coordinates, share the place.",
-    "license": ["MIT"],
+    "license": [
+      "MIT"
+    ],
     "homepage": "https://github.com/gugell/app-kit#readme",
     "repository": {
       "type": "git",
@@ -1369,7 +1465,9 @@
     "npmPkg": "nitro-ui-charts",
     "version": "0.1.1",
     "description": "Native charts for NitroUI: line, area, bar, scatter, bubble, candlestick, pie, donut and sparkline charts drawn with Core Graphics on iOS and Canvas on Android, with scrubbing, zoom, haptics, animations and accessibility.",
-    "license": ["MIT"],
+    "license": [
+      "MIT"
+    ],
     "homepage": "https://github.com/huytdps13400/nitro-ui-charts#readme",
     "repository": {
       "type": "git",
@@ -1397,7 +1495,9 @@
     "version": "0.1.1",
     "changelogUrl": "https://github.com/nhonn/nitro-device-info/blob/master/packages/nitro-device-info/CHANGELOG.md",
     "description": "Device, app, power and memory information for NitroUI apps, built with Nitro 1.0.",
-    "license": ["MIT"],
+    "license": [
+      "MIT"
+    ],
     "homepage": "https://github.com/nhonn/nitro-ui-device-info#readme",
     "repository": {
       "type": "git",
@@ -1426,7 +1526,9 @@
     "version": "0.1.0",
     "changelogUrl": "https://github.com/trentiums/nitro-ui-contacts/blob/main/CHANGELOG.md",
     "description": "Privacy-first, type-safe native contacts and contact picker for NitroUI on iOS and Android. Inspired by react-native-contacts.",
-    "license": ["MIT"],
+    "license": [
+      "MIT"
+    ],
     "homepage": "https://github.com/trentiums/nitro-ui-contacts#readme",
     "repository": {
       "type": "git",
@@ -1454,7 +1556,9 @@
     "version": "1.0.0",
     "changelogUrl": "https://github.com/gerzonc/nitro-spline/blob/main/CHANGELOG.md",
     "description": "Interactive native Spline scenes for NitroUI on iOS and Android.",
-    "license": ["MIT"],
+    "license": [
+      "MIT"
+    ],
     "repository": {
       "type": "git",
       "url": "git+https://github.com/gerzonc/nitro-spline.git"
@@ -1480,7 +1584,9 @@
     "npmPkg": "nitro-audio-api",
     "version": "1.0.0-alpha",
     "description": "react-native-audio-api's Web Audio API engine for NitroUI apps",
-    "license": ["MIT"],
+    "license": [
+      "MIT"
+    ],
     "repository": {
       "type": "git",
       "url": "git+https://github.com/software-mansion/react-native-audio-api.git",
@@ -1492,7 +1598,7 @@
     "watchers": 10,
     "createdAt": "2024-07-03T09:13:20Z",
     "updatedAt": "2026-12-10T04:57:18Z",
-    "pushedAt": "2026-12-14T06:31:41Z",
+    "pushedAt": "2026-12-14T10:12:22Z",
     "archived": false,
     "npmDownloads": {
       "lastWeek": 50,
@@ -1507,7 +1613,9 @@
     "npmPkg": "nitro-collapsible-tabs",
     "version": "0.2.0",
     "description": "Native scrolling, a collapsible profile header, and pinned tabs for Margelo NitroUI.",
-    "license": ["MIT"],
+    "license": [
+      "MIT"
+    ],
     "homepage": "https://github.com/ramssutharr/nitro-collapsible-tabs#readme",
     "repository": {
       "type": "git",
@@ -1535,7 +1643,9 @@
     "version": "0.1.0",
     "changelogUrl": "https://github.com/jonstuebe/nitro-ui-biometrics/blob/main/CHANGELOG.md",
     "description": "Biometric authentication for NitroUI apps on iOS and Android: Face ID, Touch ID, fingerprint and the device passcode.",
-    "license": ["MIT"],
+    "license": [
+      "MIT"
+    ],
     "homepage": "https://github.com/jonstuebe/nitro-ui-biometrics#readme",
     "repository": {
       "type": "git",
@@ -1564,7 +1674,9 @@
     "version": "0.1.1",
     "changelogUrl": "https://github.com/gamitolab/nitro-ui-brownfield/blob/main/CHANGELOG.md",
     "description": "Renders Nitro UI surfaces inside an existing native iOS or Android app.",
-    "license": ["MIT"],
+    "license": [
+      "MIT"
+    ],
     "homepage": "https://nuib.gamitolab.com",
     "repository": {
       "type": "git",
@@ -1594,7 +1706,9 @@
     "version": "0.1.1",
     "changelogUrl": "https://github.com/gamitolab/nitro-ui-brownfield/blob/main/CHANGELOG.md",
     "description": "nuib: packages a Nitro UI project as one binary dependency per platform for a native app.",
-    "license": ["MIT"],
+    "license": [
+      "MIT"
+    ],
     "homepage": "https://nuib.gamitolab.com",
     "repository": {
       "type": "git",
@@ -1623,7 +1737,9 @@
     "version": "0.1.0",
     "changelogUrl": "https://github.com/nhonn/nitro-local-auth/blob/master/packages/nitro-local-auth/CHANGELOG.md",
     "description": "Biometric and device passcode authentication for NitroUI apps, built with Nitro 1.0.",
-    "license": ["MIT"],
+    "license": [
+      "MIT"
+    ],
     "homepage": "https://github.com/nhonn/nitro-local-auth#readme",
     "repository": {
       "type": "git",
@@ -1652,7 +1768,9 @@
     "version": "0.1.0",
     "changelogUrl": "https://github.com/nhonn/nitro-ui-sketch/blob/master/packages/nitro-ui-sketch/CHANGELOG.md",
     "description": "PencilKit-style ink canvas for NitroUI: pressure-sensitive pens, erasers, lasso, zoom, undo and export on iOS and Android.",
-    "license": ["MIT"],
+    "license": [
+      "MIT"
+    ],
     "homepage": "https://github.com/nhonn/nitro-ui-sketch#readme",
     "repository": {
       "type": "git",
@@ -1682,7 +1800,9 @@
     "version": "0.1.1",
     "changelogUrl": "https://github.com/Aris-ngoy/nitroui-libraries/blob/main/packages/nitro-ui-background-downloader/CHANGELOG.md",
     "description": "Background file downloader for NitroUI with pause, resume, progress tracking, and relaunch reattachment on iOS and Android.",
-    "license": ["MIT"],
+    "license": [
+      "MIT"
+    ],
     "homepage": "https://github.com/Aris-ngoy/nitroui-libraries/tree/main/packages/nitro-ui-background-downloader#readme",
     "repository": {
       "type": "git",
@@ -1711,7 +1831,9 @@
     "version": "0.1.0",
     "changelogUrl": "https://github.com/JaydeepAgravat/nitro-ui-notifications/blob/main/CHANGELOG.md",
     "description": "Local and push notifications for NitroUI apps: permissions, display, scheduling, taps and actions, APNs and FCM tokens.",
-    "license": ["MIT"],
+    "license": [
+      "MIT"
+    ],
     "repository": {
       "type": "git",
       "url": "git+https://github.com/JaydeepAgravat/nitro-ui-notifications.git",
@@ -1738,7 +1860,9 @@
     "npmPkg": "nitro-geolocation",
     "version": "0.2.0",
     "description": "Native geolocation for NitroUI apps: Core Location on iOS, fused and platform location on Android, with background tracking, geofencing and activity recognition. Built with Nitro 1.0.",
-    "license": ["MIT"],
+    "license": [
+      "MIT"
+    ],
     "homepage": "https://github.com/EricPKerr/nitro-geolocation#readme",
     "repository": {
       "type": "git",
@@ -1766,7 +1890,9 @@
     "version": "0.2.0",
     "changelogUrl": "https://github.com/yash-vaghela21/nitro-ui-media-picker/blob/main/packages/nitro-ui-media-picker/CHANGELOG.md",
     "description": "Pick photos and videos, or capture them with the camera, in NitroUI apps on iOS and Android.",
-    "license": ["MIT"],
+    "license": [
+      "MIT"
+    ],
     "homepage": "https://github.com/yash-vaghela21/nitro-ui-media-picker#readme",
     "repository": {
       "type": "git",
@@ -1794,7 +1920,9 @@
     "android": true,
     "version": "0.2.0",
     "description": "Real CSS for NitroUI: className on views, a compiled stylesheet, the cascade and CSS layout",
-    "license": ["MIT"],
+    "license": [
+      "MIT"
+    ],
     "homepage": "https://github.com/sakhnyuk/nucss#readme",
     "repository": {
       "type": "git",
@@ -1822,7 +1950,9 @@
     "android": true,
     "version": "0.2.0",
     "description": "Tailwind CSS 4 for nucss (NitroUI and React Native Fabric): Tailwind's own compiler in front of nucss's",
-    "license": ["MIT"],
+    "license": [
+      "MIT"
+    ],
     "homepage": "https://github.com/sakhnyuk/nucss#readme",
     "repository": {
       "type": "git",
@@ -1851,7 +1981,9 @@
     "version": "0.1.0",
     "changelogUrl": "https://github.com/jonstuebe/nitro-ui-bluetooth/blob/main/CHANGELOG.md",
     "description": "Bluetooth Low Energy for NitroUI apps on iOS and Android: scan, connect, read, write and notifications.",
-    "license": ["MIT"],
+    "license": [
+      "MIT"
+    ],
     "homepage": "https://github.com/jonstuebe/nitro-ui-bluetooth#readme",
     "repository": {
       "type": "git",
@@ -1880,7 +2012,9 @@
     "version": "0.1.0",
     "changelogUrl": "https://github.com/jonstuebe/nitro-ui-calendar/blob/main/CHANGELOG.md",
     "description": "Calendars and events for NitroUI apps on iOS and Android: permissions, reading, writing and the system event screens.",
-    "license": ["MIT"],
+    "license": [
+      "MIT"
+    ],
     "homepage": "https://github.com/jonstuebe/nitro-ui-calendar#readme",
     "repository": {
       "type": "git",
@@ -1909,7 +2043,9 @@
     "version": "0.1.0",
     "changelogUrl": "https://github.com/jonstuebe/nitro-ui-camera/blob/main/CHANGELOG.md",
     "description": "A live camera preview for NitroUI apps on iOS and Android: front and back cameras, flash, zoom, still pictures and camera permission.",
-    "license": ["MIT"],
+    "license": [
+      "MIT"
+    ],
     "homepage": "https://github.com/jonstuebe/nitro-ui-camera#readme",
     "repository": {
       "type": "git",
@@ -1939,7 +2075,9 @@
     "version": "0.1.0",
     "changelogUrl": "https://github.com/jonstuebe/nitro-ui-file-system/blob/main/CHANGELOG.md",
     "description": "File system access for NitroUI apps on iOS and Android: read, write, inspect, copy, move, list and download files.",
-    "license": ["MIT"],
+    "license": [
+      "MIT"
+    ],
     "homepage": "https://github.com/jonstuebe/nitro-ui-file-system#readme",
     "repository": {
       "type": "git",
@@ -1968,7 +2106,9 @@
     "version": "0.1.0",
     "changelogUrl": "https://github.com/jonstuebe/nitro-ui-image-picker/blob/main/CHANGELOG.md",
     "description": "Image and video picking for NitroUI apps on iOS and Android: the photo library picker and the camera.",
-    "license": ["MIT"],
+    "license": [
+      "MIT"
+    ],
     "homepage": "https://github.com/jonstuebe/nitro-ui-image-picker#readme",
     "repository": {
       "type": "git",
@@ -1997,7 +2137,9 @@
     "version": "0.1.0",
     "changelogUrl": "https://github.com/jonstuebe/nitro-ui-keep-awake/blob/main/CHANGELOG.md",
     "description": "Keep the screen awake in NitroUI apps on iOS and Android: tagged activations, read-back state and change listeners.",
-    "license": ["MIT"],
+    "license": [
+      "MIT"
+    ],
     "homepage": "https://github.com/jonstuebe/nitro-ui-keep-awake#readme",
     "repository": {
       "type": "git",
@@ -2026,7 +2168,9 @@
     "version": "0.1.0",
     "changelogUrl": "https://github.com/jonstuebe/nitro-ui-location/blob/main/CHANGELOG.md",
     "description": "Device location for NitroUI apps on iOS and Android: current and last known position, position and compass watching, reverse geocoding and the location permission.",
-    "license": ["MIT"],
+    "license": [
+      "MIT"
+    ],
     "homepage": "https://github.com/jonstuebe/nitro-ui-location#readme",
     "repository": {
       "type": "git",
@@ -2054,7 +2198,9 @@
     "version": "0.1.0",
     "changelogUrl": "https://github.com/jonstuebe/nitro-ui-reminders/blob/main/CHANGELOG.md",
     "description": "Reminders for NitroUI apps on iOS through EventKit: permissions, reminder lists, reading, writing and change events.",
-    "license": ["MIT"],
+    "license": [
+      "MIT"
+    ],
     "homepage": "https://github.com/jonstuebe/nitro-ui-reminders#readme",
     "repository": {
       "type": "git",
@@ -2083,7 +2229,9 @@
     "version": "0.1.0",
     "changelogUrl": "https://github.com/jonstuebe/nitro-ui-sensors/blob/main/CHANGELOG.md",
     "description": "Motion sensors for NitroUI apps on iOS and Android: accelerometer, gyroscope, magnetometer, barometer and device motion.",
-    "license": ["MIT"],
+    "license": [
+      "MIT"
+    ],
     "homepage": "https://github.com/jonstuebe/nitro-ui-sensors#readme",
     "repository": {
       "type": "git",
@@ -2112,7 +2260,9 @@
     "version": "0.1.0",
     "changelogUrl": "https://github.com/jonstuebe/nitro-ui-sms/blob/main/CHANGELOG.md",
     "description": "Send text messages from NitroUI apps on iOS and Android: the system SMS composer with recipients, a body and attachments.",
-    "license": ["MIT"],
+    "license": [
+      "MIT"
+    ],
     "homepage": "https://github.com/jonstuebe/nitro-ui-sms#readme",
     "repository": {
       "type": "git",
@@ -2141,7 +2291,9 @@
     "version": "0.1.0",
     "changelogUrl": "https://github.com/jonstuebe/nitro-ui-status-bar/blob/main/CHANGELOG.md",
     "description": "Status bar style and visibility for NitroUI apps on iOS and Android: a <StatusBar /> component and imperative setters.",
-    "license": ["MIT"],
+    "license": [
+      "MIT"
+    ],
     "homepage": "https://github.com/jonstuebe/nitro-ui-status-bar#readme",
     "repository": {
       "type": "git",
@@ -2170,7 +2322,9 @@
     "version": "0.1.0",
     "changelogUrl": "https://github.com/jonstuebe/nitro-ui-svg/blob/main/CHANGELOG.md",
     "description": "SVG for NitroUI apps on iOS and Android: draw SVG markup or a URI as sharp vectors, or compose shapes declaratively.",
-    "license": ["MIT"],
+    "license": [
+      "MIT"
+    ],
     "homepage": "https://github.com/jonstuebe/nitro-ui-svg#readme",
     "repository": {
       "type": "git",
@@ -2199,7 +2353,9 @@
     "version": "0.4.1",
     "changelogUrl": "https://github.com/VanitasCaesar1/torq/blob/main/CHANGELOG.md",
     "description": "Over-the-air updates for NitroUI apps: a NitroUI native module and <TorqProvider>.",
-    "license": ["MIT"],
+    "license": [
+      "MIT"
+    ],
     "homepage": "https://github.com/VanitasCaesar1/torq#readme",
     "repository": {
       "type": "git",
@@ -2229,7 +2385,9 @@
     "version": "0.4.1",
     "changelogUrl": "https://github.com/VanitasCaesar1/torq/blob/main/CHANGELOG.md",
     "description": "CLI for Torq: deploy the server, publish, roll out and roll back over-the-air updates for NitroUI apps.",
-    "license": ["MIT"],
+    "license": [
+      "MIT"
+    ],
     "homepage": "https://github.com/VanitasCaesar1/torq#readme",
     "repository": {
       "type": "git",
@@ -2258,7 +2416,9 @@
     "version": "0.6.0",
     "changelogUrl": "https://github.com/tastydev/nitro-nfc/blob/master/CHANGELOG.md",
     "description": "Read and write NFC tags and cards in NitroUI (NDEF, IsoDep, MIFARE, NfcA/B/F/V), built as a Nitro module.",
-    "license": ["MIT"],
+    "license": [
+      "MIT"
+    ],
     "homepage": "https://github.com/tastydev/nitro-nfc#readme",
     "repository": {
       "type": "git",
@@ -2287,7 +2447,9 @@
     "npmPkg": "nitro-compat",
     "version": "0.1.0",
     "description": "React Native compatibility primitives for NitroUI: AppState, Linking, and other core APIs the runtime does not provide.",
-    "license": ["MIT"],
+    "license": [
+      "MIT"
+    ],
     "repository": "https://github.com/rohanskalkat/nitro-packages",
     "stars": 1,
     "forks": 0,
@@ -2311,7 +2473,9 @@
     "npmPkg": "nitro-network-info",
     "version": "0.1.0",
     "description": "Network connectivity state and reachability for NitroUI, ported from expo-network.",
-    "license": ["MIT"],
+    "license": [
+      "MIT"
+    ],
     "repository": "https://github.com/rohanskalkat/nitro-packages",
     "stars": 1,
     "forks": 0,
@@ -2335,7 +2499,9 @@
     "version": "0.1.2",
     "changelogUrl": "https://github.com/citricacid-pl/nitro-ui-date-picker/blob/main/package/CHANGELOG.md",
     "description": "Native date and time picker for NitroUI: UIDatePicker on iOS, platform pickers on Android.",
-    "license": ["MIT"],
+    "license": [
+      "MIT"
+    ],
     "homepage": "https://github.com/citricacid-pl/nitro-ui-date-picker#readme",
     "repository": {
       "type": "git",
@@ -2363,7 +2529,9 @@
     "android": true,
     "version": "0.2.0",
     "description": "Shared createIconSet for NitroUI vector icon packages",
-    "license": ["MIT"],
+    "license": [
+      "MIT"
+    ],
     "homepage": "https://anultravioletaurora.github.io/nitro-ui-vector-icons/",
     "repository": {
       "type": "git",
@@ -2391,7 +2559,9 @@
     "android": true,
     "version": "0.2.0",
     "description": "Iconoir icons for NitroUI, as an icon font component and as per-icon SVGs",
-    "license": ["MIT"],
+    "license": [
+      "MIT"
+    ],
     "homepage": "https://anultravioletaurora.github.io/nitro-ui-vector-icons/#iconoir",
     "repository": {
       "type": "git",
@@ -2419,7 +2589,10 @@
     "android": true,
     "version": "0.2.0",
     "description": "Material Design Icons for NitroUI, as an icon font component and as per-icon SVGs",
-    "license": ["MIT", "Apache-2.0"],
+    "license": [
+      "MIT",
+      "Apache-2.0"
+    ],
     "homepage": "https://anultravioletaurora.github.io/nitro-ui-vector-icons/#material-design-icons",
     "repository": {
       "type": "git",
@@ -2448,7 +2621,9 @@
     "version": "0.1.0",
     "changelogUrl": "https://github.com/JaydeepAgravat/nitro-ui-card-swipe/blob/main/CHANGELOG.md",
     "description": "A card deck swiper for NitroUI. Pure TypeScript, no native code, no React renders while you drag.",
-    "license": ["MIT"],
+    "license": [
+      "MIT"
+    ],
     "homepage": "https://jaydeepagravat.github.io/nitro-ui-card-swipe/",
     "repository": {
       "type": "git",
