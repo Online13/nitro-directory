@@ -27,7 +27,7 @@ type Props = {
 };
 
 export default function LibraryTile({ library }: Props) {
-  const name = library.npmPkg ?? library.githubUrl.split('/').filter(Boolean).at(-1);;
+  const name = library.npmPkg ?? library.githubUrl.split('/').filter(Boolean).at(-1);
   const repositoryUrl = typeof library.repository === 'string' ? library.repository : library.repository?.url;
   const websiteUrl =
     library.homepage && !isRepositoryOrReadmeUrl(library.homepage, [library.githubUrl, repositoryUrl])
