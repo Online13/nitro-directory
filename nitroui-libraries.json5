@@ -484,4 +484,10 @@
     ios: true,
     android: true,
   },
+  {
+    githubUrl: 'https://github.com/Online13/nitro-ui-kit/tree/main/packages/registry',
+    ios: true,
+    android: true,
+    dev: true,
+  },
 ]
