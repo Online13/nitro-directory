@@ -16,7 +16,13 @@ const npmMaxAttempts = 4;
 type DownloadPeriod = 'last-week' | 'last-month';
 type NpmPackageDownload = { downloads?: number; error?: string } | null;
 type NpmDownloadsResponse = NpmPackageDownload | Record<string, NpmPackageDownload>;
-type NpmRegistryLatest = { dist?: { unpackedSize?: number } } | null;
+type NpmRegistryLatest = {
+  version?: string;
+  dist?: {
+    unpackedSize?: number;
+    attestations?: { provenance?: { predicateType?: string } };
+  };
+} | null;
 
 async function readEntries(): Promise<DirectoryEntry[]> {
   const parsed: unknown = Bun.JSON5.parse(await Bun.file(inputPath).text());
@@ -309,9 +315,9 @@ async function fetchDownloads(packageNames: string[], period: DownloadPeriod): P
   return downloads;
 }
 
-async function fetchPackageSizes(packageNames: string[]): Promise<Map<string, number | null>> {
+async function fetchLatestPackages(packageNames: string[]): Promise<Map<string, NpmRegistryLatest>> {
   const uniqueNames = [...new Set(packageNames)];
-  const sizes = new Map<string, number | null>();
+  const packages = new Map<string, NpmRegistryLatest>();
 
   await Promise.all(
     uniqueNames.map(async packageName => {
@@ -324,11 +330,11 @@ async function fetchPackageSizes(packageNames: string[]): Promise<Map<string, nu
         throw new Error(`npm registry returned an invalid unpacked size for ${packageName}`);
       }
 
-      sizes.set(packageName, size ?? null);
+      packages.set(packageName, packageData);
     })
   );
 
-  return sizes;
+  return packages;
 }
 
 async function enrichEntry(entry: DirectoryEntry): Promise<EnrichedEntry> {
@@ -391,20 +397,26 @@ async function main() {
   }
 
   const npmPackages = enrichedEntries.flatMap(entry => (entry.npmPkg ? [entry.npmPkg] : []));
-  const [lastWeekDownloads, lastMonthDownloads, packageSizes] = await Promise.all([
+  const [lastWeekDownloads, lastMonthDownloads, latestPackages] = await Promise.all([
     fetchDownloads(npmPackages, 'last-week'),
     fetchDownloads(npmPackages, 'last-month'),
-    fetchPackageSizes(npmPackages),
+    fetchLatestPackages(npmPackages),
   ]);
   const outputEntries = enrichedEntries.map(entry => {
     const lastWeek = entry.npmPkg ? (lastWeekDownloads.get(entry.npmPkg) ?? null) : null;
     const lastMonth = entry.npmPkg ? (lastMonthDownloads.get(entry.npmPkg) ?? null) : null;
-    const npmPackageSizeBytes = entry.npmPkg ? (packageSizes.get(entry.npmPkg) ?? null) : null;
+    const latestPackage = entry.npmPkg ? (latestPackages.get(entry.npmPkg) ?? null) : null;
+    const npmPackageSizeBytes = latestPackage?.dist?.unpackedSize ?? null;
+    const hasProvenance =
+      entry.version !== undefined &&
+      latestPackage?.version === entry.version &&
+      latestPackage.dist?.attestations?.provenance?.predicateType === 'https://slsa.dev/provenance/v1';
 
     return {
       ...entry,
       npmDownloads: lastWeek === null || lastMonth === null ? null : { lastWeek, lastMonth },
       npmPackageSizeBytes,
+      hasProvenance,
     };
   });
 

@@ -99,7 +99,8 @@ export default function Tooltip({
             data-open={open}
             {...getFloatingProps()}
             className={tw(
-              'tooltip-wrapper dark:border-rule pointer-events-none z-40 max-w-64 border border-[#0e0b09] bg-[#0e0b09] px-2.5 py-1.5 text-xs font-light wrap-break-word text-zinc-200 shadow-lg backdrop-blur-sm',
+              'tooltip-wrapper pointer-events-none z-40 max-w-64 border border-[#0e0b09] bg-[#0e0b09] px-2.5 py-1.5 text-xs font-light wrap-break-word text-zinc-200 shadow-lg backdrop-blur-sm',
+              'dark:border-[#291f18]',
               tooltipClassName
             )}>
             {content}

@@ -29,6 +29,7 @@ export type EnrichedEntry = DirectoryEntry & {
   changelogUrl?: string;
   npmDownloads?: { lastWeek: number; lastMonth: number } | null;
   npmPackageSizeBytes?: number | null;
+  hasProvenance?: boolean;
 };
 
 export type GitHubRepository = {

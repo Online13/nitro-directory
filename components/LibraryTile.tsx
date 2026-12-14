@@ -6,6 +6,7 @@ import {
   GithubLogoIcon,
   GlobeIcon,
   PackageIcon,
+  SealCheckIcon,
   StarIcon,
 } from '@phosphor-icons/react/ssr';
 
@@ -81,17 +82,30 @@ export default function LibraryTile({ library }: Props) {
           {(library.version || websiteUrl) && (
             <div className="flex items-center gap-x-2.5 max-sm:col-span-2 max-sm:row-start-2">
               <span className="text-muted opacity-40 max-sm:hidden">•</span>
-              {library.version &&
-                (library.changelogUrl ? (
-                  <ExternalLink
-                    href={library.changelogUrl}
-                    ariaLabel={`View ${name} changelog`}
-                    className="text-muted font-mono text-xs">
-                    {library.version}
-                  </ExternalLink>
-                ) : (
-                  <span className="text-muted font-mono text-xs">{library.version}</span>
-                ))}
+              {library.version && (
+                <span className="inline-flex items-center gap-1">
+                  {library.changelogUrl ? (
+                    <ExternalLink
+                      href={library.changelogUrl}
+                      ariaLabel={`View ${name} changelog`}
+                      className="text-muted font-mono text-xs">
+                      {library.version}
+                    </ExternalLink>
+                  ) : (
+                    <span className="text-muted font-mono text-xs">{library.version}</span>
+                  )}
+                  {library.hasProvenance && (
+                    <Tooltip content="Trusted publisher" sideOffset={9}>
+                      <SealCheckIcon
+                        size={14}
+                        className="text-green-600 opacity-80"
+                        weight="duotone"
+                        aria-hidden="true"
+                      />
+                    </Tooltip>
+                  )}
+                </span>
+              )}
               {library.version && websiteUrl && <span className="text-muted opacity-40">•</span>}
               {websiteUrl && (
                 <ExternalLink
