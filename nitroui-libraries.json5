@@ -508,6 +508,7 @@
   },
   {
     githubUrl: 'https://github.com/Online13/nitro-ui-kit/tree/main/packages/pressable',
+    npmPkg: "nitro-ui-pressable",
     ios: true,
     android: true,
   },
